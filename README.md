@@ -1,3 +1,3 @@
-# Terra Mortis updates
+# Shall Not Perish updates
 
-Releases of the Windows build of Terra Mortis. The game checks here for updates.
+Releases of the Windows build of Shall Not Perish. The game checks here for updates.
